@@ -1,0 +1,601 @@
+order_id,order_date,region,product,category,units_sold,unit_price,revenue
+ORD1380,2023-01-02,West,Notebook Pack,Stationery,13,260,3380
+ORD1103,2023-01-03,West,Smartphone,Electronics,1,21466,21466
+ORD1574,2023-01-03,South,Laptop,Electronics,1,55762,55762
+ORD1464,2023-01-03,South,Water Bottle,Home,11,469,5159
+ORD1302,2023-01-04,North,Headphones,Electronics,5,2468,12340
+ORD1409,2023-01-06,South,Notebook Pack,Stationery,5,248,1240
+ORD1477,2023-01-07,South,Smartphone,Electronics,1,21871,21871
+ORD1414,2023-01-07,South,Notebook Pack,Stationery,15,258,3870
+ORD1299,2023-01-08,South,Pen Set,Stationery,7,183,1281
+ORD1232,2023-01-08,South,Study Desk,Furniture,3,9058,27174
+ORD1539,2023-01-08,East,Notebook Pack,Stationery,5,257,1285
+ORD1169,2023-01-09,East,Office Chair,Furniture,4,7383,29532
+ORD1271,2023-01-09,North,Headphones,Electronics,4,2422,9688
+ORD1368,2023-01-09,South,Desk Lamp,Home,8,1197,9576
+ORD1428,2023-01-10,East,Notebook Pack,Stationery,4,242,968
+ORD1453,2023-01-10,North,Desk Lamp,Home,11,1156,12716
+ORD1137,2023-01-12,South,Office Chair,Furniture,4,7571,30284
+ORD1384,2023-01-12,North,Notebook Pack,Stationery,10,253,2530
+ORD1146,2023-01-13,South,Notebook Pack,Stationery,6,248,1488
+ORD1116,2023-01-14,East,Notebook Pack,Stationery,12,252,3024
+ORD1327,2023-01-14,West,Office Chair,Furniture,3,7484,22452
+ORD1249,2023-01-16,West,Pen Set,Stationery,8,175,1400
+ORD1561,2023-01-16,East,Study Desk,Furniture,2,9186,18372
+ORD1055,2023-01-16,South,Notebook Pack,Stationery,16,259,4144
+ORD1351,2023-01-17,South,Office Chair,Furniture,2,7454,14908
+ORD1396,2023-01-17,East,Notebook Pack,Stationery,5,242,1210
+ORD1573,2023-01-18,East,Smartphone,Electronics,1,22841,22841
+ORD1583,2023-01-19,North,Study Desk,Furniture,2,9171,18342
+ORD1545,2023-01-20,South,Study Desk,Furniture,2,9629,19258
+ORD1541,2023-01-21,West,Office Chair,Furniture,2,7298,14596
+ORD1149,2023-01-22,West,Smartphone,Electronics,2,21160,42320
+ORD1278,2023-01-24,East,Notebook Pack,Stationery,8,250,2000
+ORD1035,2023-01-24,North,Pen Set,Stationery,5,173,865
+ORD1044,2023-01-25,East,Water Bottle,Home,6,444,2664
+ORD1517,2023-01-25,West,Notebook Pack,Stationery,13,253,3289
+ORD1386,2023-01-25,South,Pen Set,Stationery,14,177,2478
+ORD1068,2023-01-28,South,Desk Lamp,Home,10,1200,12000
+ORD1216,2023-01-29,West,Laptop,Electronics,1,55251,55251
+ORD1126,2023-01-29,South,Water Bottle,Home,8,444,3552
+ORD1438,2023-01-30,South,Study Desk,Furniture,3,9259,27777
+ORD1430,2023-01-31,East,Study Desk,Furniture,3,9480,28440
+ORD1245,2023-01-31,West,Laptop,Electronics,1,55377,55377
+ORD1279,2023-01-31,East,Pen Set,Stationery,4,180,720
+ORD1006,2023-02-01,West,Office Chair,Furniture,2,7576,15152
+ORD1195,2023-02-01,South,Headphones,Electronics,5,2414,12070
+ORD1171,2023-02-02,East,Desk Lamp,Home,16,1254,20064
+ORD1000,2023-02-02,South,Pen Set,Stationery,11,181,1991
+ORD1132,2023-02-03,North,Desk Lamp,Home,13,1204,15652
+ORD1358,2023-02-03,South,Desk Lamp,Home,9,1217,10953
+ORD1032,2023-02-03,North,Study Desk,Furniture,4,9211,36844
+ORD1242,2023-02-04,South,Desk Lamp,Home,12,1158,13896
+ORD1375,2023-02-04,East,Headphones,Electronics,4,2431,9724
+ORD1009,2023-02-04,South,Backpack,Accessories,5,1785,8925
+ORD1580,2023-02-04,East,Pen Set,Stationery,14,174,2436
+ORD1086,2023-02-05,South,Study Desk,Furniture,2,9397,18794
+ORD1217,2023-02-05,South,Smartphone,Electronics,1,22096,22096
+ORD1587,2023-02-06,West,Notebook Pack,Stationery,5,255,1275
+ORD1579,2023-02-07,North,Laptop,Electronics,2,54822,109644
+ORD1257,2023-02-07,West,Laptop,Electronics,1,54658,54658
+ORD1582,2023-02-08,North,Pen Set,Stationery,6,176,1056
+ORD1170,2023-02-08,South,Pen Set,Stationery,8,173,1384
+ORD1459,2023-02-08,East,Office Chair,Furniture,3,7151,21453
+ORD1515,2023-02-08,North,Study Desk,Furniture,3,9757,29271
+ORD1321,2023-02-09,West,Notebook Pack,Stationery,4,251,1004
+ORD1309,2023-02-09,South,Laptop,Electronics,1,56349,56349
+ORD1479,2023-02-09,South,Backpack,Accessories,12,1805,21660
+ORD1500,2023-02-11,North,Study Desk,Furniture,6,9897,59382
+ORD1119,2023-02-11,West,Notebook Pack,Stationery,15,259,3885
+ORD1364,2023-02-12,West,Desk Lamp,Home,15,1235,18525
+ORD1537,2023-02-12,South,Office Chair,Furniture,3,7287,21861
+ORD1496,2023-02-13,North,Backpack,Accessories,13,1744,22672
+ORD1197,2023-02-13,North,Study Desk,Furniture,3,9895,29685
+ORD1312,2023-02-13,West,Office Chair,Furniture,2,7595,15190
+ORD1385,2023-02-14,West,Pen Set,Stationery,6,188,1128
+ORD1417,2023-02-14,West,Study Desk,Furniture,6,9568,57408
+ORD1435,2023-02-15,East,Water Bottle,Home,15,446,6690
+ORD1220,2023-02-16,North,Laptop,Electronics,1,56127,56127
+ORD1156,2023-02-16,South,Water Bottle,Home,11,451,4961
+ORD1017,2023-02-16,South,Headphones,Electronics,4,2516,10064
+ORD1433,2023-02-17,West,Office Chair,Furniture,6,7643,45858
+ORD1073,2023-02-17,East,Laptop,Electronics,2,55466,110932
+ORD1442,2023-02-18,East,Study Desk,Furniture,3,9470,28410
+ORD1413,2023-02-18,West,Office Chair,Furniture,4,7409,29636
+ORD1117,2023-02-21,North,Study Desk,Furniture,5,9050,45250
+ORD1461,2023-02-21,East,Pen Set,Stationery,16,183,2928
+ORD1099,2023-02-21,South,Laptop,Electronics,1,54390,54390
+ORD1305,2023-02-21,East,Water Bottle,Home,13,450,5850
+ORD1240,2023-02-21,North,Headphones,Electronics,3,2434,7302
+ORD1328,2023-02-21,East,Study Desk,Furniture,2,9165,18330
+ORD1527,2023-02-22,East,Pen Set,Stationery,6,187,1122
+ORD1407,2023-02-22,South,Notebook Pack,Stationery,9,244,2196
+ORD1255,2023-02-22,South,Backpack,Accessories,10,1726,17260
+ORD1521,2023-02-23,North,Laptop,Electronics,1,53461,53461
+ORD1456,2023-02-24,West,Study Desk,Furniture,6,9238,55428
+ORD1181,2023-02-25,West,Pen Set,Stationery,9,172,1548
+ORD1272,2023-02-25,West,Smartphone,Electronics,1,21136,21136
+ORD1356,2023-02-25,West,Study Desk,Furniture,2,9909,19818
+ORD1389,2023-02-25,West,Water Bottle,Home,15,435,6525
+ORD1532,2023-02-26,North,Water Bottle,Home,14,461,6454
+ORD1535,2023-02-26,South,Laptop,Electronics,2,56353,112706
+ORD1057,2023-02-26,South,Pen Set,Stationery,7,186,1302
+ORD1177,2023-02-28,North,Smartphone,Electronics,2,22817,45634
+ORD1286,2023-02-28,South,Laptop,Electronics,1,57648,57648
+ORD1082,2023-02-28,North,Desk Lamp,Home,9,1192,10728
+ORD1167,2023-03-02,North,Study Desk,Furniture,5,9158,45790
+ORD1466,2023-03-02,South,Desk Lamp,Home,13,1242,16146
+ORD1531,2023-03-02,South,Pen Set,Stationery,9,172,1548
+ORD1040,2023-03-02,East,Pen Set,Stationery,4,186,744
+ORD1349,2023-03-02,South,Headphones,Electronics,2,2443,4886
+ORD1186,2023-03-02,West,Laptop,Electronics,1,56132,56132
+ORD1261,2023-03-04,East,Desk Lamp,Home,7,1205,8435
+ORD1410,2023-03-05,East,Headphones,Electronics,6,2438,14628
+ORD1258,2023-03-05,South,Pen Set,Stationery,6,188,1128
+ORD1543,2023-03-05,West,Backpack,Accessories,7,1883,13181
+ORD1229,2023-03-06,South,Laptop,Electronics,1,54703,54703
+ORD1250,2023-03-07,North,Desk Lamp,Home,16,1236,19776
+ORD1348,2023-03-07,West,Desk Lamp,Home,13,1178,15314
+ORD1391,2023-03-07,East,Notebook Pack,Stationery,11,239,2629
+ORD1468,2023-03-08,North,Office Chair,Furniture,5,7163,35815
+ORD1022,2023-03-08,West,Smartphone,Electronics,1,22868,22868
+ORD1563,2023-03-08,North,Notebook Pack,Stationery,15,240,3600
+ORD1252,2023-03-10,West,Desk Lamp,Home,9,1244,11196
+ORD1071,2023-03-11,East,Pen Set,Stationery,9,178,1602
+ORD1522,2023-03-12,West,Headphones,Electronics,3,2553,7659
+ORD1542,2023-03-13,West,Desk Lamp,Home,13,1143,14859
+ORD1051,2023-03-13,West,Pen Set,Stationery,15,173,2595
+ORD1397,2023-03-13,North,Office Chair,Furniture,4,7257,29028
+ORD1425,2023-03-14,South,Laptop,Electronics,1,56359,56359
+ORD1101,2023-03-14,South,Pen Set,Stationery,4,181,724
+ORD1223,2023-03-15,East,Pen Set,Stationery,7,178,1246
+ORD1008,2023-03-15,East,Desk Lamp,Home,9,1171,10539
+ORD1338,2023-03-15,West,Study Desk,Furniture,5,9799,48995
+ORD1141,2023-03-20,North,Water Bottle,Home,9,464,4176
+ORD1362,2023-03-23,North,Backpack,Accessories,9,1870,16830
+ORD1077,2023-03-24,South,Laptop,Electronics,1,52818,52818
+ORD1031,2023-03-24,West,Office Chair,Furniture,6,7564,45384
+ORD1566,2023-03-25,West,Laptop,Electronics,1,57694,57694
+ORD1411,2023-03-25,East,Water Bottle,Home,9,462,4158
+ORD1325,2023-03-26,South,Desk Lamp,Home,9,1161,10449
+ORD1485,2023-03-26,East,Backpack,Accessories,5,1753,8765
+ORD1147,2023-03-27,South,Office Chair,Furniture,6,7402,44412
+ORD1509,2023-03-28,North,Laptop,Electronics,2,53812,107624
+ORD1326,2023-03-28,North,Notebook Pack,Stationery,8,246,1968
+ORD1565,2023-03-28,West,Smartphone,Electronics,2,21057,42114
+ORD1592,2023-03-29,West,Smartphone,Electronics,1,21377,21377
+ORD1188,2023-03-29,West,Notebook Pack,Stationery,16,260,4160
+ORD1383,2023-03-29,South,Pen Set,Stationery,6,176,1056
+ORD1096,2023-03-29,East,Water Bottle,Home,12,432,5184
+ORD1314,2023-03-31,West,Notebook Pack,Stationery,4,260,1040
+ORD1118,2023-03-31,East,Headphones,Electronics,4,2561,10244
+ORD1507,2023-04-01,South,Desk Lamp,Home,9,1189,10701
+ORD1482,2023-04-02,West,Desk Lamp,Home,8,1230,9840
+ORD1567,2023-04-02,South,Office Chair,Furniture,3,7181,21543
+ORD1345,2023-04-04,South,Smartphone,Electronics,2,21763,43526
+ORD1379,2023-04-06,North,Notebook Pack,Stationery,16,259,4144
+ORD1210,2023-04-06,North,Laptop,Electronics,1,56815,56815
+ORD1208,2023-04-07,South,Office Chair,Furniture,2,7775,15550
+ORD1205,2023-04-08,North,Water Bottle,Home,15,440,6600
+ORD1291,2023-04-08,West,Water Bottle,Home,14,464,6496
+ORD1508,2023-04-09,West,Desk Lamp,Home,11,1245,13695
+ORD1215,2023-04-10,West,Backpack,Accessories,10,1853,18530
+ORD1142,2023-04-11,West,Pen Set,Stationery,9,180,1620
+ORD1504,2023-04-11,North,Office Chair,Furniture,3,7480,22440
+ORD1280,2023-04-11,South,Laptop,Electronics,1,54570,54570
+ORD1038,2023-04-12,West,Water Bottle,Home,13,435,5655
+ORD1412,2023-04-12,South,Headphones,Electronics,5,2568,12840
+ORD1110,2023-04-12,West,Pen Set,Stationery,4,178,712
+ORD1398,2023-04-13,West,Desk Lamp,Home,7,1237,8659
+ORD1313,2023-04-13,West,Desk Lamp,Home,11,1230,13530
+ORD1151,2023-04-13,South,Smartphone,Electronics,1,22743,22743
+ORD1572,2023-04-14,South,Office Chair,Furniture,3,7598,22794
+ORD1533,2023-04-14,East,Water Bottle,Home,6,439,2634
+ORD1298,2023-04-14,North,Laptop,Electronics,1,54162,54162
+ORD1449,2023-04-15,South,Smartphone,Electronics,1,22666,22666
+ORD1494,2023-04-16,East,Office Chair,Furniture,3,7633,22899
+ORD1095,2023-04-16,South,Headphones,Electronics,2,2470,4940
+ORD1480,2023-04-16,South,Desk Lamp,Home,9,1229,11061
+ORD1341,2023-04-17,West,Study Desk,Furniture,3,9254,27762
+ORD1153,2023-04-18,South,Desk Lamp,Home,16,1176,18816
+ORD1270,2023-04-18,East,Study Desk,Furniture,5,9915,49575
+ORD1418,2023-04-19,North,Laptop,Electronics,2,57717,115434
+ORD1441,2023-04-20,East,Backpack,Accessories,5,1728,8640
+ORD1262,2023-04-20,West,Smartphone,Electronics,1,21302,21302
+ORD1352,2023-04-20,South,Pen Set,Stationery,13,176,2288
+ORD1189,2023-04-21,East,Laptop,Electronics,1,52498,52498
+ORD1306,2023-04-21,South,Study Desk,Furniture,5,9725,48625
+ORD1135,2023-04-21,East,Pen Set,Stationery,5,186,930
+ORD1225,2023-04-22,North,Laptop,Electronics,1,54403,54403
+ORD1238,2023-04-23,South,Laptop,Electronics,1,57399,57399
+ORD1332,2023-04-24,South,Headphones,Electronics,6,2513,15078
+ORD1525,2023-04-24,South,Backpack,Accessories,16,1720,27520
+ORD1399,2023-04-24,South,Notebook Pack,Stationery,12,244,2928
+ORD1446,2023-04-25,North,Headphones,Electronics,3,2447,7341
+ORD1087,2023-04-25,West,Notebook Pack,Stationery,6,246,1476
+ORD1337,2023-04-26,North,Smartphone,Electronics,2,22546,45092
+ORD1308,2023-04-26,South,Office Chair,Furniture,3,7287,21861
+ORD1367,2023-04-26,North,Office Chair,Furniture,3,7137,21411
+ORD1402,2023-04-27,North,Notebook Pack,Stationery,15,254,3810
+ORD1553,2023-04-27,North,Desk Lamp,Home,11,1237,13607
+ORD1524,2023-04-27,South,Backpack,Accessories,7,1799,12593
+ORD1320,2023-04-28,North,Backpack,Accessories,7,1762,12334
+ORD1166,2023-04-28,North,Pen Set,Stationery,13,175,2275
+ORD1594,2023-04-28,West,Notebook Pack,Stationery,11,260,2860
+ORD1065,2023-04-29,East,Pen Set,Stationery,14,186,2604
+ORD1253,2023-05-01,West,Headphones,Electronics,5,2612,13060
+ORD1076,2023-05-01,West,Notebook Pack,Stationery,7,242,1694
+ORD1486,2023-05-02,West,Backpack,Accessories,15,1801,27015
+ORD1293,2023-05-02,North,Desk Lamp,Home,7,1234,8638
+ORD1370,2023-05-03,South,Headphones,Electronics,3,2477,7431
+ORD1168,2023-05-03,North,Smartphone,Electronics,1,21315,21315
+ORD1198,2023-05-04,East,Office Chair,Furniture,5,7551,37755
+ORD1196,2023-05-06,North,Desk Lamp,Home,7,1204,8428
+ORD1138,2023-05-07,South,Water Bottle,Home,7,467,3269
+ORD1267,2023-05-07,West,Backpack,Accessories,16,1751,28016
+ORD1043,2023-05-10,South,Study Desk,Furniture,6,9078,54468
+ORD1520,2023-05-11,East,Laptop,Electronics,1,52384,52384
+ORD1300,2023-05-13,South,Laptop,Electronics,2,55945,111890
+ORD1193,2023-05-13,North,Backpack,Accessories,5,1721,8605
+ORD1052,2023-05-13,East,Headphones,Electronics,4,2404,9616
+ORD1200,2023-05-14,East,Laptop,Electronics,2,54698,109396
+ORD1062,2023-05-14,North,Laptop,Electronics,2,54032,108064
+ORD1392,2023-05-15,West,Smartphone,Electronics,2,22988,45976
+ORD1331,2023-05-16,South,Pen Set,Stationery,13,173,2249
+ORD1067,2023-05-16,West,Backpack,Accessories,6,1886,11316
+ORD1021,2023-05-16,South,Study Desk,Furniture,4,9227,36908
+ORD1373,2023-05-17,West,Study Desk,Furniture,2,9820,19640
+ORD1575,2023-05-17,East,Office Chair,Furniture,2,7517,15034
+ORD1497,2023-05-17,West,Water Bottle,Home,5,463,2315
+ORD1378,2023-05-19,South,Office Chair,Furniture,3,7871,23613
+ORD1187,2023-05-20,South,Pen Set,Stationery,12,176,2112
+ORD1093,2023-05-22,South,Desk Lamp,Home,4,1178,4712
+ORD1551,2023-05-24,West,Notebook Pack,Stationery,14,243,3402
+ORD1439,2023-05-26,North,Backpack,Accessories,10,1841,18410
+ORD1026,2023-05-27,West,Office Chair,Furniture,4,7477,29908
+ORD1584,2023-05-28,North,Study Desk,Furniture,2,9259,18518
+ORD1163,2023-05-29,North,Desk Lamp,Home,6,1145,6870
+ORD1162,2023-05-30,North,Desk Lamp,Home,11,1214,13354
+ORD1143,2023-05-30,North,Headphones,Electronics,2,2516,5032
+ORD1064,2023-05-30,South,Notebook Pack,Stationery,12,252,3024
+ORD1372,2023-05-30,North,Study Desk,Furniture,4,9550,38200
+ORD1495,2023-05-31,South,Laptop,Electronics,1,55127,55127
+ORD1571,2023-06-01,East,Pen Set,Stationery,8,185,1480
+ORD1247,2023-06-01,East,Laptop,Electronics,1,55205,55205
+ORD1424,2023-06-02,East,Backpack,Accessories,15,1781,26715
+ORD1164,2023-06-02,West,Office Chair,Furniture,5,7471,37355
+ORD1463,2023-06-02,East,Water Bottle,Home,5,437,2185
+ORD1274,2023-06-02,East,Pen Set,Stationery,9,180,1620
+ORD1499,2023-06-05,North,Study Desk,Furniture,5,9711,48555
+ORD1546,2023-06-06,East,Notebook Pack,Stationery,14,256,3584
+ORD1472,2023-06-07,South,Water Bottle,Home,13,462,6006
+ORD1237,2023-06-07,West,Smartphone,Electronics,1,22035,22035
+ORD1090,2023-06-08,South,Desk Lamp,Home,7,1195,8365
+ORD1004,2023-06-08,West,Backpack,Accessories,12,1715,20580
+ORD1406,2023-06-08,West,Backpack,Accessories,13,1884,24492
+ORD1434,2023-06-08,South,Laptop,Electronics,2,57656,115312
+ORD1154,2023-06-08,East,Notebook Pack,Stationery,15,259,3885
+ORD1353,2023-06-08,North,Study Desk,Furniture,5,9376,46880
+ORD1081,2023-06-09,North,Smartphone,Electronics,1,21799,21799
+ORD1139,2023-06-09,South,Backpack,Accessories,5,1777,8885
+ORD1120,2023-06-10,South,Smartphone,Electronics,1,21992,21992
+ORD1297,2023-06-10,North,Laptop,Electronics,1,55721,55721
+ORD1003,2023-06-10,East,Smartphone,Electronics,2,22463,44926
+ORD1029,2023-06-11,West,Office Chair,Furniture,4,7170,28680
+ORD1284,2023-06-11,North,Backpack,Accessories,12,1825,21900
+ORD1046,2023-06-12,North,Study Desk,Furniture,3,9605,28815
+ORD1185,2023-06-12,South,Notebook Pack,Stationery,15,239,3585
+ORD1218,2023-06-13,East,Pen Set,Stationery,11,187,2057
+ORD1266,2023-06-13,West,Backpack,Accessories,10,1788,17880
+ORD1019,2023-06-14,North,Smartphone,Electronics,1,21045,21045
+ORD1213,2023-06-14,East,Headphones,Electronics,3,2611,7833
+ORD1030,2023-06-14,West,Water Bottle,Home,10,437,4370
+ORD1505,2023-06-15,West,Smartphone,Electronics,1,23071,23071
+ORD1536,2023-06-16,South,Water Bottle,Home,14,467,6538
+ORD1221,2023-06-16,East,Pen Set,Stationery,5,180,900
+ORD1204,2023-06-16,North,Water Bottle,Home,5,436,2180
+ORD1113,2023-06-17,West,Water Bottle,Home,11,428,4708
+ORD1334,2023-06-17,West,Study Desk,Furniture,4,9091,36364
+ORD1175,2023-06-18,West,Desk Lamp,Home,7,1150,8050
+ORD1484,2023-06-18,West,Headphones,Electronics,2,2404,4808
+ORD1072,2023-06-18,West,Pen Set,Stationery,16,178,2848
+ORD1230,2023-06-19,East,Headphones,Electronics,2,2608,5216
+ORD1053,2023-06-20,South,Backpack,Accessories,13,1822,23686
+ORD1276,2023-06-20,South,Notebook Pack,Stationery,16,248,3968
+ORD1473,2023-06-20,West,Notebook Pack,Stationery,14,241,3374
+ORD1123,2023-06-21,West,Smartphone,Electronics,1,22631,22631
+ORD1366,2023-06-21,West,Pen Set,Stationery,15,172,2580
+ORD1069,2023-06-21,South,Smartphone,Electronics,2,21986,43972
+ORD1289,2023-06-22,East,Headphones,Electronics,4,2494,9976
+ORD1108,2023-06-22,South,Study Desk,Furniture,5,9075,45375
+ORD1518,2023-06-23,South,Water Bottle,Home,10,457,4570
+ORD1075,2023-06-23,South,Water Bottle,Home,14,442,6188
+ORD1275,2023-06-26,West,Notebook Pack,Stationery,10,250,2500
+ORD1281,2023-06-27,East,Backpack,Accessories,6,1722,10332
+ORD1443,2023-06-28,East,Office Chair,Furniture,3,7275,21825
+ORD1234,2023-06-29,East,Backpack,Accessories,5,1747,8735
+ORD1562,2023-06-29,West,Backpack,Accessories,10,1748,17480
+ORD1283,2023-06-29,South,Smartphone,Electronics,1,21402,21402
+ORD1251,2023-06-30,North,Backpack,Accessories,4,1821,7284
+ORD1184,2023-06-30,West,Study Desk,Furniture,4,9936,39744
+ORD1202,2023-06-30,West,Notebook Pack,Stationery,15,262,3930
+ORD1182,2023-07-01,South,Smartphone,Electronics,2,22076,44152
+ORD1054,2023-07-01,West,Notebook Pack,Stationery,14,241,3374
+ORD1405,2023-07-02,South,Desk Lamp,Home,11,1173,12903
+ORD1179,2023-07-02,West,Backpack,Accessories,7,1787,12509
+ORD1452,2023-07-02,South,Notebook Pack,Stationery,9,244,2196
+ORD1404,2023-07-02,East,Smartphone,Electronics,1,21418,21418
+ORD1020,2023-07-02,West,Study Desk,Furniture,6,9026,54156
+ORD1555,2023-07-04,North,Notebook Pack,Stationery,14,252,3528
+ORD1419,2023-07-04,South,Smartphone,Electronics,1,20985,20985
+ORD1114,2023-07-04,West,Desk Lamp,Home,6,1145,6870
+ORD1158,2023-07-04,North,Smartphone,Electronics,2,22418,44836
+ORD1444,2023-07-05,North,Water Bottle,Home,9,436,3924
+ORD1343,2023-07-07,South,Study Desk,Furniture,5,9193,45965
+ORD1016,2023-07-07,East,Headphones,Electronics,5,2454,12270
+ORD1548,2023-07-08,South,Pen Set,Stationery,5,180,900
+ORD1365,2023-07-09,South,Notebook Pack,Stationery,7,249,1743
+ORD1295,2023-07-10,West,Pen Set,Stationery,8,182,1456
+ORD1448,2023-07-10,West,Pen Set,Stationery,9,187,1683
+ORD1577,2023-07-11,South,Smartphone,Electronics,1,21884,21884
+ORD1010,2023-07-12,South,Backpack,Accessories,7,1846,12922
+ORD1487,2023-07-13,West,Desk Lamp,Home,13,1201,15613
+ORD1506,2023-07-13,North,Headphones,Electronics,4,2398,9592
+ORD1350,2023-07-14,South,Laptop,Electronics,1,52970,52970
+ORD1560,2023-07-15,North,Notebook Pack,Stationery,14,246,3444
+ORD1288,2023-07-17,North,Laptop,Electronics,2,57182,114364
+ORD1538,2023-07-17,North,Water Bottle,Home,11,451,4961
+ORD1304,2023-07-18,West,Study Desk,Furniture,4,9797,39188
+ORD1294,2023-07-18,East,Water Bottle,Home,15,447,6705
+ORD1028,2023-07-19,South,Notebook Pack,Stationery,15,261,3915
+ORD1330,2023-07-19,South,Notebook Pack,Stationery,6,245,1470
+ORD1228,2023-07-19,West,Backpack,Accessories,10,1850,18500
+ORD1056,2023-07-19,West,Water Bottle,Home,7,461,3227
+ORD1131,2023-07-22,North,Study Desk,Furniture,4,9497,37988
+ORD1033,2023-07-22,South,Office Chair,Furniture,2,7635,15270
+ORD1112,2023-07-22,West,Water Bottle,Home,15,454,6810
+ORD1307,2023-07-22,North,Smartphone,Electronics,2,21911,43822
+ORD1455,2023-07-22,East,Desk Lamp,Home,10,1188,11880
+ORD1329,2023-07-22,East,Notebook Pack,Stationery,4,244,976
+ORD1157,2023-07-23,West,Office Chair,Furniture,2,7473,14946
+ORD1133,2023-07-24,South,Water Bottle,Home,14,471,6594
+ORD1078,2023-07-26,North,Notebook Pack,Stationery,11,259,2849
+ORD1130,2023-07-26,South,Water Bottle,Home,12,462,5544
+ORD1125,2023-07-26,North,Smartphone,Electronics,1,22833,22833
+ORD1115,2023-07-27,North,Water Bottle,Home,6,458,2748
+ORD1436,2023-07-27,South,Desk Lamp,Home,6,1188,7128
+ORD1287,2023-07-28,North,Smartphone,Electronics,1,21932,21932
+ORD1569,2023-07-28,North,Desk Lamp,Home,10,1239,12390
+ORD1128,2023-07-29,South,Study Desk,Furniture,2,9282,18564
+ORD1534,2023-07-30,West,Pen Set,Stationery,9,187,1683
+ORD1227,2023-07-31,South,Backpack,Accessories,9,1724,15516
+ORD1596,2023-07-31,South,Water Bottle,Home,7,453,3171
+ORD1265,2023-08-01,West,Pen Set,Stationery,15,183,2745
+ORD1423,2023-08-01,South,Backpack,Accessories,6,1726,10356
+ORD1241,2023-08-02,West,Pen Set,Stationery,13,172,2236
+ORD1259,2023-08-03,South,Backpack,Accessories,5,1778,8890
+ORD1269,2023-08-04,North,Laptop,Electronics,1,53179,53179
+ORD1547,2023-08-04,West,Water Bottle,Home,14,451,6314
+ORD1519,2023-08-05,West,Study Desk,Furniture,6,9813,58878
+ORD1454,2023-08-06,South,Laptop,Electronics,2,57441,114882
+ORD1467,2023-08-06,East,Pen Set,Stationery,10,175,1750
+ORD1393,2023-08-07,North,Study Desk,Furniture,2,9408,18816
+ORD1530,2023-08-07,West,Study Desk,Furniture,4,9923,39692
+ORD1136,2023-08-09,North,Water Bottle,Home,10,436,4360
+ORD1493,2023-08-09,South,Office Chair,Furniture,3,7677,23031
+ORD1192,2023-08-10,South,Water Bottle,Home,8,433,3464
+ORD1489,2023-08-10,South,Smartphone,Electronics,1,21769,21769
+ORD1268,2023-08-12,North,Study Desk,Furniture,3,9711,29133
+ORD1322,2023-08-13,East,Study Desk,Furniture,3,9864,29592
+ORD1342,2023-08-15,North,Desk Lamp,Home,13,1183,15379
+ORD1239,2023-08-17,South,Desk Lamp,Home,13,1257,16341
+ORD1244,2023-08-18,North,Laptop,Electronics,2,53323,106646
+ORD1084,2023-08-18,East,Smartphone,Electronics,1,22939,22939
+ORD1598,2023-08-18,South,Backpack,Accessories,5,1810,9050
+ORD1191,2023-08-19,South,Study Desk,Furniture,5,9821,49105
+ORD1039,2023-08-19,West,Desk Lamp,Home,13,1156,15028
+ORD1457,2023-08-20,North,Water Bottle,Home,14,466,6524
+ORD1129,2023-08-20,South,Pen Set,Stationery,9,174,1566
+ORD1474,2023-08-20,West,Study Desk,Furniture,5,9767,48835
+ORD1340,2023-08-20,South,Pen Set,Stationery,15,186,2790
+ORD1098,2023-08-21,East,Laptop,Electronics,1,56227,56227
+ORD1599,2023-08-23,East,Pen Set,Stationery,11,182,2002
+ORD1568,2023-08-23,West,Desk Lamp,Home,8,1156,9248
+ORD1025,2023-08-24,South,Headphones,Electronics,2,2598,5196
+ORD1501,2023-08-26,South,Study Desk,Furniture,5,9960,49800
+ORD1243,2023-08-26,South,Laptop,Electronics,2,52598,105196
+ORD1122,2023-08-27,North,Backpack,Accessories,10,1711,17110
+ORD1002,2023-08-27,West,Water Bottle,Home,6,465,2790
+ORD1315,2023-08-29,West,Study Desk,Furniture,6,9284,55704
+ORD1254,2023-08-30,North,Headphones,Electronics,3,2462,7386
+ORD1371,2023-08-30,North,Study Desk,Furniture,3,9565,28695
+ORD1445,2023-08-30,South,Smartphone,Electronics,1,21920,21920
+ORD1155,2023-08-30,South,Study Desk,Furniture,6,9048,54288
+ORD1236,2023-08-31,East,Backpack,Accessories,15,1749,26235
+ORD1107,2023-08-31,West,Notebook Pack,Stationery,5,254,1270
+ORD1161,2023-08-31,North,Notebook Pack,Stationery,9,247,2223
+ORD1478,2023-08-31,East,Study Desk,Furniture,5,9858,49290
+ORD1121,2023-09-01,South,Desk Lamp,Home,8,1196,9568
+ORD1310,2023-09-01,West,Water Bottle,Home,10,433,4330
+ORD1282,2023-09-02,West,Study Desk,Furniture,5,9588,47940
+ORD1079,2023-09-02,South,Desk Lamp,Home,11,1211,13321
+ORD1311,2023-09-03,West,Smartphone,Electronics,1,21337,21337
+ORD1048,2023-09-05,East,Desk Lamp,Home,9,1247,11223
+ORD1415,2023-09-05,North,Backpack,Accessories,5,1748,8740
+ORD1256,2023-09-05,East,Headphones,Electronics,6,2431,14586
+ORD1549,2023-09-06,West,Backpack,Accessories,4,1791,7164
+ORD1059,2023-09-07,South,Headphones,Electronics,3,2624,7872
+ORD1097,2023-09-07,East,Notebook Pack,Stationery,7,242,1694
+ORD1190,2023-09-07,North,Laptop,Electronics,1,57397,57397
+ORD1074,2023-09-08,East,Pen Set,Stationery,15,173,2595
+ORD1586,2023-09-09,South,Smartphone,Electronics,2,21626,43252
+ORD1421,2023-09-11,East,Laptop,Electronics,1,55104,55104
+ORD1183,2023-09-12,East,Smartphone,Electronics,1,23086,23086
+ORD1007,2023-09-12,North,Notebook Pack,Stationery,9,250,2250
+ORD1174,2023-09-12,North,Backpack,Accessories,6,1885,11310
+ORD1203,2023-09-13,East,Desk Lamp,Home,12,1177,14124
+ORD1085,2023-09-13,South,Backpack,Accessories,8,1878,15024
+ORD1042,2023-09-13,North,Backpack,Accessories,6,1775,10650
+ORD1222,2023-09-14,South,Smartphone,Electronics,1,21904,21904
+ORD1109,2023-09-15,South,Study Desk,Furniture,6,9923,59538
+ORD1540,2023-09-16,South,Backpack,Accessories,6,1754,10524
+ORD1014,2023-09-19,South,Pen Set,Stationery,14,176,2464
+ORD1211,2023-09-19,North,Backpack,Accessories,7,1886,13202
+ORD1176,2023-09-19,East,Study Desk,Furniture,4,9644,38576
+ORD1429,2023-09-19,South,Office Chair,Furniture,4,7433,29732
+ORD1394,2023-09-20,West,Notebook Pack,Stationery,11,258,2838
+ORD1235,2023-09-20,East,Water Bottle,Home,13,471,6123
+ORD1173,2023-09-21,West,Water Bottle,Home,8,464,3712
+ORD1224,2023-09-21,West,Pen Set,Stationery,9,178,1602
+ORD1460,2023-09-22,West,Water Bottle,Home,12,435,5220
+ORD1317,2023-09-23,North,Water Bottle,Home,4,471,1884
+ORD1316,2023-09-24,North,Notebook Pack,Stationery,7,240,1680
+ORD1376,2023-09-26,South,Laptop,Electronics,1,56612,56612
+ORD1012,2023-09-26,West,Water Bottle,Home,13,453,5889
+ORD1214,2023-09-26,North,Water Bottle,Home,9,433,3897
+ORD1556,2023-09-26,North,Smartphone,Electronics,1,21210,21210
+ORD1470,2023-09-27,West,Pen Set,Stationery,12,177,2124
+ORD1431,2023-09-27,East,Smartphone,Electronics,1,22796,22796
+ORD1058,2023-09-29,East,Laptop,Electronics,1,55143,55143
+ORD1061,2023-09-29,West,Water Bottle,Home,16,446,7136
+ORD1511,2023-09-30,South,Headphones,Electronics,2,2471,4942
+ORD1377,2023-09-30,South,Notebook Pack,Stationery,14,259,3626
+ORD1390,2023-09-30,East,Office Chair,Furniture,2,7271,14542
+ORD1359,2023-10-01,South,Study Desk,Furniture,3,9849,29547
+ORD1462,2023-10-01,South,Smartphone,Electronics,2,22622,45244
+ORD1492,2023-10-02,South,Backpack,Accessories,17,1754,29818
+ORD1233,2023-10-04,East,Smartphone,Electronics,2,21247,42494
+ORD1041,2023-10-04,West,Desk Lamp,Home,16,1178,18848
+ORD1246,2023-10-04,South,Smartphone,Electronics,2,22907,45814
+ORD1050,2023-10-05,South,Study Desk,Furniture,4,9120,36480
+ORD1013,2023-10-05,West,Office Chair,Furniture,4,7414,29656
+ORD1206,2023-10-06,East,Notebook Pack,Stationery,15,262,3930
+ORD1127,2023-10-07,North,Laptop,Electronics,2,55358,110716
+ORD1488,2023-10-07,South,Pen Set,Stationery,10,181,1810
+ORD1422,2023-10-07,West,Backpack,Accessories,13,1856,24128
+ORD1088,2023-10-08,East,Study Desk,Furniture,8,9453,75624
+ORD1319,2023-10-08,South,Pen Set,Stationery,10,175,1750
+ORD1369,2023-10-09,North,Laptop,Electronics,2,54969,109938
+ORD1172,2023-10-09,East,Laptop,Electronics,2,54477,108954
+ORD1001,2023-10-10,West,Water Bottle,Home,17,452,7684
+ORD1401,2023-10-11,South,Water Bottle,Home,23,434,9982
+ORD1111,2023-10-12,East,Notebook Pack,Stationery,9,261,2349
+ORD1106,2023-10-12,West,Laptop,Electronics,2,55536,111072
+ORD1209,2023-10-12,West,Desk Lamp,Home,18,1225,22050
+ORD1597,2023-10-12,East,Desk Lamp,Home,9,1175,10575
+ORD1049,2023-10-12,North,Backpack,Accessories,20,1877,37540
+ORD1024,2023-10-13,West,Pen Set,Stationery,19,174,3306
+ORD1277,2023-10-13,South,Water Bottle,Home,9,472,4248
+ORD1475,2023-10-14,South,Smartphone,Electronics,1,22965,22965
+ORD1015,2023-10-14,East,Pen Set,Stationery,16,180,2880
+ORD1159,2023-10-14,South,Water Bottle,Home,17,435,7395
+ORD1248,2023-10-15,North,Backpack,Accessories,9,1823,16407
+ORD1105,2023-10-15,East,Notebook Pack,Stationery,14,261,3654
+ORD1212,2023-10-15,West,Pen Set,Stationery,9,186,1674
+ORD1558,2023-10-17,South,Office Chair,Furniture,9,7802,70218
+ORD1260,2023-10-17,East,Desk Lamp,Home,23,1232,28336
+ORD1134,2023-10-18,North,Headphones,Electronics,7,2616,18312
+ORD1483,2023-10-18,West,Notebook Pack,Stationery,19,245,4655
+ORD1070,2023-10-18,North,Desk Lamp,Home,11,1257,13827
+ORD1104,2023-10-18,South,Smartphone,Electronics,2,22719,45438
+ORD1590,2023-10-20,South,Study Desk,Furniture,6,9752,58512
+ORD1595,2023-10-20,North,Pen Set,Stationery,24,176,4224
+ORD1427,2023-10-21,South,Headphones,Electronics,3,2422,7266
+ORD1091,2023-10-21,West,Water Bottle,Home,20,457,9140
+ORD1550,2023-10-21,North,Office Chair,Furniture,3,7605,22815
+ORD1471,2023-10-21,East,Headphones,Electronics,6,2530,15180
+ORD1102,2023-10-21,North,Smartphone,Electronics,3,22562,67686
+ORD1290,2023-10-22,South,Laptop,Electronics,2,52582,105164
+ORD1226,2023-10-23,East,Pen Set,Stationery,21,173,3633
+ORD1335,2023-10-23,North,Desk Lamp,Home,16,1198,19168
+ORD1165,2023-10-25,North,Water Bottle,Home,7,451,3157
+ORD1513,2023-10-26,West,Headphones,Electronics,3,2596,7788
+ORD1148,2023-10-27,West,Office Chair,Furniture,2,7438,14876
+ORD1027,2023-10-28,North,Office Chair,Furniture,6,7482,44892
+ORD1523,2023-10-29,North,Headphones,Electronics,3,2516,7548
+ORD1301,2023-10-29,South,Laptop,Electronics,1,57533,57533
+ORD1432,2023-10-29,South,Water Bottle,Home,8,456,3648
+ORD1481,2023-10-30,West,Desk Lamp,Home,9,1238,11142
+ORD1333,2023-10-30,West,Pen Set,Stationery,23,184,4232
+ORD1552,2023-10-30,North,Study Desk,Furniture,4,9869,39476
+ORD1037,2023-10-30,East,Headphones,Electronics,5,2481,12405
+ORD1387,2023-10-31,North,Office Chair,Furniture,6,7543,45258
+ORD1100,2023-10-31,South,Notebook Pack,Stationery,16,243,3888
+ORD1083,2023-10-31,South,Desk Lamp,Home,19,1216,23104
+ORD1089,2023-10-31,South,Water Bottle,Home,14,453,6342
+ORD1544,2023-10-31,South,Office Chair,Furniture,7,7658,53606
+ORD1581,2023-11-01,North,Desk Lamp,Home,10,1236,12360
+ORD1588,2023-11-02,North,Notebook Pack,Stationery,19,259,4921
+ORD1512,2023-11-03,East,Smartphone,Electronics,2,23056,46112
+ORD1018,2023-11-03,North,Laptop,Electronics,2,55972,111944
+ORD1458,2023-11-03,South,Study Desk,Furniture,3,9404,28212
+ORD1589,2023-11-04,East,Laptop,Electronics,1,52678,52678
+ORD1092,2023-11-04,South,Desk Lamp,Home,16,1207,19312
+ORD1360,2023-11-05,South,Smartphone,Electronics,2,23097,46194
+ORD1476,2023-11-06,South,Water Bottle,Home,16,460,7360
+ORD1296,2023-11-07,South,Notebook Pack,Stationery,7,259,1813
+ORD1559,2023-11-07,West,Office Chair,Furniture,3,7816,23448
+ORD1145,2023-11-08,South,Office Chair,Furniture,8,7580,60640
+ORD1150,2023-11-09,South,Desk Lamp,Home,23,1235,28405
+ORD1124,2023-11-09,North,Water Bottle,Home,10,442,4420
+ORD1231,2023-11-09,South,Headphones,Electronics,6,2528,15168
+ORD1036,2023-11-10,East,Headphones,Electronics,2,2427,4854
+ORD1005,2023-11-10,West,Notebook Pack,Stationery,18,239,4302
+ORD1426,2023-11-12,West,Laptop,Electronics,2,54293,108586
+ORD1503,2023-11-13,West,Smartphone,Electronics,2,22304,44608
+ORD1491,2023-11-13,East,Study Desk,Furniture,7,9892,69244
+ORD1395,2023-11-16,South,Pen Set,Stationery,21,183,3843
+ORD1557,2023-11-16,North,Backpack,Accessories,15,1885,28275
+ORD1516,2023-11-18,North,Desk Lamp,Home,9,1180,10620
+ORD1374,2023-11-20,South,Smartphone,Electronics,2,21139,42278
+ORD1034,2023-11-21,North,Smartphone,Electronics,1,21371,21371
+ORD1564,2023-11-21,North,Notebook Pack,Stationery,18,241,4338
+ORD1047,2023-11-22,South,Notebook Pack,Stationery,18,243,4374
+ORD1357,2023-11-22,South,Pen Set,Stationery,11,180,1980
+ORD1361,2023-11-22,South,Study Desk,Furniture,4,9608,38432
+ORD1388,2023-11-22,South,Headphones,Electronics,4,2449,9796
+ORD1578,2023-11-23,North,Headphones,Electronics,3,2462,7386
+ORD1363,2023-11-23,North,Headphones,Electronics,5,2602,13010
+ORD1094,2023-11-24,West,Laptop,Electronics,1,54152,54152
+ORD1303,2023-11-24,South,Backpack,Accessories,23,1787,41101
+ORD1178,2023-11-25,West,Headphones,Electronics,7,2534,17738
+ORD1591,2023-11-26,South,Headphones,Electronics,7,2452,17164
+ORD1219,2023-11-26,South,Desk Lamp,Home,13,1257,16341
+ORD1066,2023-11-27,West,Notebook Pack,Stationery,23,242,5566
+ORD1344,2023-11-27,South,Smartphone,Electronics,1,21928,21928
+ORD1201,2023-11-28,South,Office Chair,Furniture,5,7172,35860
+ORD1528,2023-12-01,East,Notebook Pack,Stationery,16,238,3808
+ORD1152,2023-12-01,South,Laptop,Electronics,2,53814,107628
+ORD1323,2023-12-01,South,Smartphone,Electronics,1,22573,22573
+ORD1529,2023-12-03,West,Pen Set,Stationery,15,178,2670
+ORD1060,2023-12-03,South,Smartphone,Electronics,2,20997,41994
+ORD1585,2023-12-04,West,Office Chair,Furniture,7,7757,54299
+ORD1576,2023-12-04,South,Office Chair,Furniture,8,7660,61280
+ORD1263,2023-12-04,East,Water Bottle,Home,8,442,3536
+ORD1451,2023-12-04,North,Office Chair,Furniture,7,7331,51317
+ORD1526,2023-12-04,South,Backpack,Accessories,10,1773,17730
+ORD1437,2023-12-05,South,Laptop,Electronics,1,57328,57328
+ORD1498,2023-12-05,West,Laptop,Electronics,1,57533,57533
+ORD1023,2023-12-05,South,Study Desk,Furniture,6,9639,57834
+ORD1420,2023-12-05,West,Laptop,Electronics,2,53394,106788
+ORD1469,2023-12-07,South,Laptop,Electronics,3,57021,171063
+ORD1490,2023-12-07,South,Notebook Pack,Stationery,23,257,5911
+ORD1381,2023-12-08,West,Water Bottle,Home,23,442,10166
+ORD1408,2023-12-08,East,Water Bottle,Home,9,447,4023
+ORD1347,2023-12-08,West,Smartphone,Electronics,3,22554,67662
+ORD1318,2023-12-09,South,Headphones,Electronics,3,2414,7242
+ORD1285,2023-12-09,South,Water Bottle,Home,11,430,4730
+ORD1180,2023-12-09,South,Backpack,Accessories,21,1788,37548
+ORD1080,2023-12-10,North,Water Bottle,Home,15,444,6660
+ORD1382,2023-12-12,East,Notebook Pack,Stationery,21,248,5208
+ORD1570,2023-12-13,South,Pen Set,Stationery,14,181,2534
+ORD1339,2023-12-14,North,Notebook Pack,Stationery,21,249,5229
+ORD1447,2023-12-15,West,Pen Set,Stationery,17,185,3145
+ORD1292,2023-12-15,South,Notebook Pack,Stationery,16,254,4064
+ORD1273,2023-12-16,South,Smartphone,Electronics,3,21995,65985
+ORD1194,2023-12-17,North,Study Desk,Furniture,5,9818,49090
+ORD1514,2023-12-17,West,Smartphone,Electronics,2,21563,43126
+ORD1450,2023-12-17,East,Notebook Pack,Stationery,16,244,3904
+ORD1336,2023-12-18,West,Smartphone,Electronics,1,22621,22621
+ORD1502,2023-12-18,West,Desk Lamp,Home,14,1182,16548
+ORD1199,2023-12-18,East,Study Desk,Furniture,6,9402,56412
+ORD1465,2023-12-19,West,Office Chair,Furniture,3,7763,23289
+ORD1416,2023-12-20,East,Office Chair,Furniture,3,7128,21384
+ORD1063,2023-12-20,North,Headphones,Electronics,6,2612,15672
+ORD1207,2023-12-20,North,Smartphone,Electronics,1,21107,21107
+ORD1354,2023-12-20,West,Water Bottle,Home,17,438,7446
+ORD1403,2023-12-21,North,Backpack,Accessories,9,1857,16713
+ORD1045,2023-12-21,West,Office Chair,Furniture,6,7324,43944
+ORD1324,2023-12-22,North,Headphones,Electronics,5,2552,12760
+ORD1440,2023-12-22,North,Water Bottle,Home,11,461,5071
+ORD1011,2023-12-23,East,Study Desk,Furniture,5,9810,49050
+ORD1593,2023-12-24,West,Water Bottle,Home,6,459,2754
+ORD1140,2023-12-25,North,Backpack,Accessories,10,1728,17280
+ORD1554,2023-12-26,South,Office Chair,Furniture,5,7387,36935
+ORD1264,2023-12-28,North,Backpack,Accessories,14,1828,25592
+ORD1346,2023-12-28,East,Desk Lamp,Home,8,1169,9352
+ORD1144,2023-12-29,South,Water Bottle,Home,21,472,9912
+ORD1355,2023-12-29,West,Pen Set,Stationery,21,185,3885
+ORD1510,2023-12-30,North,Pen Set,Stationery,24,185,4440
+ORD1160,2023-12-30,East,Smartphone,Electronics,2,22370,44740
+ORD1400,2023-12-31,North,Backpack,Accessories,8,1874,14992

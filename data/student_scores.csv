@@ -1,0 +1,481 @@
+student_id,student_name,grade,gender,subject,marks,attendance_pct,exam_term
+S101,Aarav Kumar,9,Male,Maths,69,93.0,Term 1
+S101,Aarav Kumar,9,Male,Science,71,93.0,Term 1
+S101,Aarav Kumar,9,Male,English,79,93.0,Term 1
+S101,Aarav Kumar,9,Male,Social Studies,57,93.0,Term 1
+S102,Diya Kumar,9,Male,Maths,41,78.5,Term 1
+S102,Diya Kumar,9,Male,Science,43,78.5,Term 1
+S102,Diya Kumar,9,Male,English,47,78.5,Term 1
+S102,Diya Kumar,9,Male,Social Studies,50,78.5,Term 1
+S103,Kiran Kumar,9,Male,Maths,79,90.6,Term 1
+S103,Kiran Kumar,9,Male,Science,77,90.6,Term 1
+S103,Kiran Kumar,9,Male,English,87,90.6,Term 1
+S103,Kiran Kumar,9,Male,Social Studies,86,90.6,Term 1
+S104,Meera Kumar,9,Male,Maths,63,100.0,Term 1
+S104,Meera Kumar,9,Male,Science,67,100.0,Term 1
+S104,Meera Kumar,9,Male,English,76,100.0,Term 1
+S104,Meera Kumar,9,Male,Social Studies,62,100.0,Term 1
+S105,Rahul Kumar,9,Female,Maths,94,91.8,Term 1
+S105,Rahul Kumar,9,Female,Science,100,91.8,Term 1
+S105,Rahul Kumar,9,Female,English,91,91.8,Term 1
+S105,Rahul Kumar,9,Female,Social Studies,100,91.8,Term 1
+S106,Sneha Kumar,9,Female,Maths,63,97.0,Term 1
+S106,Sneha Kumar,9,Female,Science,68,97.0,Term 1
+S106,Sneha Kumar,9,Female,English,69,97.0,Term 1
+S106,Sneha Kumar,9,Female,Social Studies,72,97.0,Term 1
+S107,Vikram Kumar,8,Female,Maths,69,94.3,Term 1
+S107,Vikram Kumar,8,Female,Science,55,94.3,Term 1
+S107,Vikram Kumar,8,Female,English,59,94.3,Term 1
+S107,Vikram Kumar,8,Female,Social Studies,56,94.3,Term 1
+S108,Ananya Kumar,8,Female,Maths,92,87.1,Term 1
+S108,Ananya Kumar,8,Female,Science,83,87.1,Term 1
+S108,Ananya Kumar,8,Female,English,89,87.1,Term 1
+S108,Ananya Kumar,8,Female,Social Studies,85,87.1,Term 1
+S109,Arjun Kumar,8,Male,Maths,56,68.5,Term 1
+S109,Arjun Kumar,8,Male,Science,64,68.5,Term 1
+S109,Arjun Kumar,8,Male,English,84,68.5,Term 1
+S109,Arjun Kumar,8,Male,Social Studies,76,68.5,Term 1
+S110,Isha Kumar,8,Male,Maths,60,88.3,Term 1
+S110,Isha Kumar,8,Male,Science,73,88.3,Term 1
+S110,Isha Kumar,8,Male,English,68,88.3,Term 1
+S110,Isha Kumar,8,Male,Social Studies,61,88.3,Term 1
+S111,Karthik Kumar,8,Male,Maths,60,94.3,Term 1
+S111,Karthik Kumar,8,Male,Science,65,94.3,Term 1
+S111,Karthik Kumar,8,Male,English,68,94.3,Term 1
+S111,Karthik Kumar,8,Male,Social Studies,57,94.3,Term 1
+S112,Lakshmi Kumar,9,Female,Maths,62,93.5,Term 1
+S112,Lakshmi Kumar,9,Female,Science,71,93.5,Term 1
+S112,Lakshmi Kumar,9,Female,English,73,93.5,Term 1
+S112,Lakshmi Kumar,9,Female,Social Studies,66,93.5,Term 1
+S113,Nikhil Nair,8,Male,Maths,70,93.3,Term 1
+S113,Nikhil Nair,8,Male,Science,85,93.3,Term 1
+S113,Nikhil Nair,8,Male,English,94,93.3,Term 1
+S113,Nikhil Nair,8,Male,Social Studies,79,93.3,Term 1
+S114,Priya Nair,10,Male,Maths,69,72.3,Term 1
+S114,Priya Nair,10,Male,Science,71,72.3,Term 1
+S114,Priya Nair,10,Male,English,78,72.3,Term 1
+S114,Priya Nair,10,Male,Social Studies,76,72.3,Term 1
+S115,Rohan Nair,8,Female,Maths,54,90.5,Term 1
+S115,Rohan Nair,8,Female,Science,53,90.5,Term 1
+S115,Rohan Nair,8,Female,English,63,90.5,Term 1
+S115,Rohan Nair,8,Female,Social Studies,70,90.5,Term 1
+S116,Sanjana Nair,10,Male,Maths,59,84.5,Term 1
+S116,Sanjana Nair,10,Male,Science,62,84.5,Term 1
+S116,Sanjana Nair,10,Male,English,59,84.5,Term 1
+S116,Sanjana Nair,10,Male,Social Studies,79,84.5,Term 1
+S117,Tarun Nair,10,Male,Maths,69,92.7,Term 1
+S117,Tarun Nair,10,Male,Science,73,92.7,Term 1
+S117,Tarun Nair,10,Male,English,78,92.7,Term 1
+S117,Tarun Nair,10,Male,Social Studies,73,92.7,Term 1
+S118,Uma Nair,9,Male,Maths,59,90.2,Term 1
+S118,Uma Nair,9,Male,Science,63,90.2,Term 1
+S118,Uma Nair,9,Male,English,66,90.2,Term 1
+S118,Uma Nair,9,Male,Social Studies,82,90.2,Term 1
+S119,Varun Nair,10,Male,Maths,63,92.6,Term 1
+S119,Varun Nair,10,Male,Science,61,92.6,Term 1
+S119,Varun Nair,10,Male,English,70,92.6,Term 1
+S119,Varun Nair,10,Male,Social Studies,60,92.6,Term 1
+S120,Yamini Nair,10,Female,Maths,73,90.3,Term 1
+S120,Yamini Nair,10,Female,Science,64,90.3,Term 1
+S120,Yamini Nair,10,Female,English,75,90.3,Term 1
+S120,Yamini Nair,10,Female,Social Studies,76,90.3,Term 1
+S121,Aarav Nair,10,Male,Maths,57,83.7,Term 1
+S121,Aarav Nair,10,Male,Science,59,83.7,Term 1
+S121,Aarav Nair,10,Male,English,63,83.7,Term 1
+S121,Aarav Nair,10,Male,Social Studies,61,83.7,Term 1
+S122,Diya Nair,9,Male,Maths,41,74.4,Term 1
+S122,Diya Nair,9,Male,Science,46,74.4,Term 1
+S122,Diya Nair,9,Male,English,62,74.4,Term 1
+S122,Diya Nair,9,Male,Social Studies,50,74.4,Term 1
+S123,Kiran Nair,10,Male,Maths,59,98.9,Term 1
+S123,Kiran Nair,10,Male,Science,65,98.9,Term 1
+S123,Kiran Nair,10,Male,English,79,98.9,Term 1
+S123,Kiran Nair,10,Male,Social Studies,74,98.9,Term 1
+S124,Meera Nair,8,Female,Maths,49,92.9,Term 1
+S124,Meera Nair,8,Female,Science,48,92.9,Term 1
+S124,Meera Nair,8,Female,English,57,92.9,Term 1
+S124,Meera Nair,8,Female,Social Studies,47,92.9,Term 1
+S125,Rahul Reddy,8,Male,Maths,79,85.8,Term 1
+S125,Rahul Reddy,8,Male,Science,90,85.8,Term 1
+S125,Rahul Reddy,8,Male,English,94,85.8,Term 1
+S125,Rahul Reddy,8,Male,Social Studies,80,85.8,Term 1
+S126,Sneha Reddy,8,Female,Maths,73,88.8,Term 1
+S126,Sneha Reddy,8,Female,Science,82,88.8,Term 1
+S126,Sneha Reddy,8,Female,English,96,88.8,Term 1
+S126,Sneha Reddy,8,Female,Social Studies,72,88.8,Term 1
+S127,Vikram Reddy,8,Female,Maths,65,83.4,Term 1
+S127,Vikram Reddy,8,Female,Science,59,83.4,Term 1
+S127,Vikram Reddy,8,Female,English,68,83.4,Term 1
+S127,Vikram Reddy,8,Female,Social Studies,67,83.4,Term 1
+S128,Ananya Reddy,10,Female,Maths,68,75.8,Term 1
+S128,Ananya Reddy,10,Female,Science,71,75.8,Term 1
+S128,Ananya Reddy,10,Female,English,78,75.8,Term 1
+S128,Ananya Reddy,10,Female,Social Studies,73,75.8,Term 1
+S129,Arjun Reddy,8,Male,Maths,55,88.8,Term 1
+S129,Arjun Reddy,8,Male,Science,73,88.8,Term 1
+S129,Arjun Reddy,8,Male,English,77,88.8,Term 1
+S129,Arjun Reddy,8,Male,Social Studies,75,88.8,Term 1
+S130,Isha Reddy,10,Male,Maths,56,80.1,Term 1
+S130,Isha Reddy,10,Male,Science,71,80.1,Term 1
+S130,Isha Reddy,10,Male,English,77,80.1,Term 1
+S130,Isha Reddy,10,Male,Social Studies,65,80.1,Term 1
+S131,Karthik Reddy,8,Female,Maths,66,87.0,Term 1
+S131,Karthik Reddy,8,Female,Science,69,87.0,Term 1
+S131,Karthik Reddy,8,Female,English,85,87.0,Term 1
+S131,Karthik Reddy,8,Female,Social Studies,84,87.0,Term 1
+S132,Lakshmi Reddy,9,Male,Maths,60,80.2,Term 1
+S132,Lakshmi Reddy,9,Male,Science,88,80.2,Term 1
+S132,Lakshmi Reddy,9,Male,English,72,80.2,Term 1
+S132,Lakshmi Reddy,9,Male,Social Studies,81,80.2,Term 1
+S133,Nikhil Reddy,10,Male,Maths,74,100.0,Term 1
+S133,Nikhil Reddy,10,Male,Science,66,100.0,Term 1
+S133,Nikhil Reddy,10,Male,English,79,100.0,Term 1
+S133,Nikhil Reddy,10,Male,Social Studies,74,100.0,Term 1
+S134,Priya Reddy,9,Male,Maths,81,94.2,Term 1
+S134,Priya Reddy,9,Male,Science,83,94.2,Term 1
+S134,Priya Reddy,9,Male,English,92,94.2,Term 1
+S134,Priya Reddy,9,Male,Social Studies,84,94.2,Term 1
+S135,Rohan Reddy,10,Female,Maths,69,84.8,Term 1
+S135,Rohan Reddy,10,Female,Science,80,84.8,Term 1
+S135,Rohan Reddy,10,Female,English,81,84.8,Term 1
+S135,Rohan Reddy,10,Female,Social Studies,80,84.8,Term 1
+S136,Sanjana Reddy,9,Male,Maths,61,84.7,Term 1
+S136,Sanjana Reddy,9,Male,Science,63,84.7,Term 1
+S136,Sanjana Reddy,9,Male,English,70,84.7,Term 1
+S136,Sanjana Reddy,9,Male,Social Studies,68,84.7,Term 1
+S137,Tarun Iyer,10,Female,Maths,50,83.2,Term 1
+S137,Tarun Iyer,10,Female,Science,55,83.2,Term 1
+S137,Tarun Iyer,10,Female,English,52,83.2,Term 1
+S137,Tarun Iyer,10,Female,Social Studies,60,83.2,Term 1
+S138,Uma Iyer,8,Female,Maths,56,77.9,Term 1
+S138,Uma Iyer,8,Female,Science,53,77.9,Term 1
+S138,Uma Iyer,8,Female,English,51,77.9,Term 1
+S138,Uma Iyer,8,Female,Social Studies,63,77.9,Term 1
+S139,Varun Iyer,9,Female,Maths,54,78.5,Term 1
+S139,Varun Iyer,9,Female,Science,59,78.5,Term 1
+S139,Varun Iyer,9,Female,English,60,78.5,Term 1
+S139,Varun Iyer,9,Female,Social Studies,55,78.5,Term 1
+S140,Yamini Iyer,10,Female,Maths,69,84.5,Term 1
+S140,Yamini Iyer,10,Female,Science,85,84.5,Term 1
+S140,Yamini Iyer,10,Female,English,81,84.5,Term 1
+S140,Yamini Iyer,10,Female,Social Studies,100,84.5,Term 1
+S141,Aarav Iyer,10,Female,Maths,55,88.1,Term 1
+S141,Aarav Iyer,10,Female,Science,58,88.1,Term 1
+S141,Aarav Iyer,10,Female,English,73,88.1,Term 1
+S141,Aarav Iyer,10,Female,Social Studies,77,88.1,Term 1
+S142,Diya Iyer,9,Female,Maths,74,90.6,Term 1
+S142,Diya Iyer,9,Female,Science,81,90.6,Term 1
+S142,Diya Iyer,9,Female,English,70,90.6,Term 1
+S142,Diya Iyer,9,Female,Social Studies,75,90.6,Term 1
+S143,Kiran Iyer,10,Male,Maths,39,88.3,Term 1
+S143,Kiran Iyer,10,Male,Science,38,88.3,Term 1
+S143,Kiran Iyer,10,Male,English,55,88.3,Term 1
+S143,Kiran Iyer,10,Male,Social Studies,38,88.3,Term 1
+S144,Meera Iyer,9,Male,Maths,58,94.1,Term 1
+S144,Meera Iyer,9,Male,Science,67,94.1,Term 1
+S144,Meera Iyer,9,Male,English,69,94.1,Term 1
+S144,Meera Iyer,9,Male,Social Studies,75,94.1,Term 1
+S145,Rahul Iyer,8,Male,Maths,66,81.0,Term 1
+S145,Rahul Iyer,8,Male,Science,74,81.0,Term 1
+S145,Rahul Iyer,8,Male,English,77,81.0,Term 1
+S145,Rahul Iyer,8,Male,Social Studies,77,81.0,Term 1
+S146,Sneha Iyer,8,Female,Maths,64,87.2,Term 1
+S146,Sneha Iyer,8,Female,Science,70,87.2,Term 1
+S146,Sneha Iyer,8,Female,English,76,87.2,Term 1
+S146,Sneha Iyer,8,Female,Social Studies,71,87.2,Term 1
+S147,Vikram Iyer,8,Male,Maths,81,94.8,Term 1
+S147,Vikram Iyer,8,Male,Science,85,94.8,Term 1
+S147,Vikram Iyer,8,Male,English,86,94.8,Term 1
+S147,Vikram Iyer,8,Male,Social Studies,92,94.8,Term 1
+S148,Ananya Iyer,10,Female,Maths,66,89.8,Term 1
+S148,Ananya Iyer,10,Female,Science,67,89.8,Term 1
+S148,Ananya Iyer,10,Female,English,71,89.8,Term 1
+S148,Ananya Iyer,10,Female,Social Studies,66,89.8,Term 1
+S149,Arjun Sharma,8,Male,Maths,77,82.4,Term 1
+S149,Arjun Sharma,8,Male,Science,75,82.4,Term 1
+S149,Arjun Sharma,8,Male,English,74,82.4,Term 1
+S149,Arjun Sharma,8,Male,Social Studies,82,82.4,Term 1
+S150,Isha Sharma,10,Female,Maths,89,96.7,Term 1
+S150,Isha Sharma,10,Female,Science,88,96.7,Term 1
+S150,Isha Sharma,10,Female,English,100,96.7,Term 1
+S150,Isha Sharma,10,Female,Social Studies,95,96.7,Term 1
+S151,Karthik Sharma,8,Male,Maths,49,70.5,Term 1
+S151,Karthik Sharma,8,Male,Science,56,70.5,Term 1
+S151,Karthik Sharma,8,Male,English,67,70.5,Term 1
+S151,Karthik Sharma,8,Male,Social Studies,58,70.5,Term 1
+S152,Lakshmi Sharma,9,Male,Maths,64,92.4,Term 1
+S152,Lakshmi Sharma,9,Male,Science,78,92.4,Term 1
+S152,Lakshmi Sharma,9,Male,English,76,92.4,Term 1
+S152,Lakshmi Sharma,9,Male,Social Studies,88,92.4,Term 1
+S153,Nikhil Sharma,8,Female,Maths,80,91.9,Term 1
+S153,Nikhil Sharma,8,Female,Science,71,91.9,Term 1
+S153,Nikhil Sharma,8,Female,English,90,91.9,Term 1
+S153,Nikhil Sharma,8,Female,Social Studies,98,91.9,Term 1
+S154,Priya Sharma,9,Male,Maths,85,100.0,Term 1
+S154,Priya Sharma,9,Male,Science,91,100.0,Term 1
+S154,Priya Sharma,9,Male,English,77,100.0,Term 1
+S154,Priya Sharma,9,Male,Social Studies,87,100.0,Term 1
+S155,Rohan Sharma,10,Male,Maths,54,85.5,Term 1
+S155,Rohan Sharma,10,Male,Science,64,85.5,Term 1
+S155,Rohan Sharma,10,Male,English,59,85.5,Term 1
+S155,Rohan Sharma,10,Male,Social Studies,61,85.5,Term 1
+S156,Sanjana Sharma,10,Female,Maths,71,89.7,Term 1
+S156,Sanjana Sharma,10,Female,Science,84,89.7,Term 1
+S156,Sanjana Sharma,10,Female,English,88,89.7,Term 1
+S156,Sanjana Sharma,10,Female,Social Studies,83,89.7,Term 1
+S157,Tarun Sharma,9,Female,Maths,56,83.3,Term 1
+S157,Tarun Sharma,9,Female,Science,66,83.3,Term 1
+S157,Tarun Sharma,9,Female,English,67,83.3,Term 1
+S157,Tarun Sharma,9,Female,Social Studies,75,83.3,Term 1
+S158,Uma Sharma,9,Male,Maths,58,92.4,Term 1
+S158,Uma Sharma,9,Male,Science,61,92.4,Term 1
+S158,Uma Sharma,9,Male,English,55,92.4,Term 1
+S158,Uma Sharma,9,Male,Social Studies,41,92.4,Term 1
+S159,Varun Sharma,8,Male,Maths,59,100.0,Term 1
+S159,Varun Sharma,8,Male,Science,82,100.0,Term 1
+S159,Varun Sharma,8,Male,English,75,100.0,Term 1
+S159,Varun Sharma,8,Male,Social Studies,71,100.0,Term 1
+S160,Yamini Sharma,8,Male,Maths,89,100.0,Term 1
+S160,Yamini Sharma,8,Male,Science,90,100.0,Term 1
+S160,Yamini Sharma,8,Male,English,87,100.0,Term 1
+S160,Yamini Sharma,8,Male,Social Studies,83,100.0,Term 1
+S161,Aarav Menon,9,Female,Maths,75,85.0,Term 1
+S161,Aarav Menon,9,Female,Science,81,85.0,Term 1
+S161,Aarav Menon,9,Female,English,93,85.0,Term 1
+S161,Aarav Menon,9,Female,Social Studies,84,85.0,Term 1
+S162,Diya Menon,8,Female,Maths,80,97.2,Term 1
+S162,Diya Menon,8,Female,Science,87,97.2,Term 1
+S162,Diya Menon,8,Female,English,77,97.2,Term 1
+S162,Diya Menon,8,Female,Social Studies,87,97.2,Term 1
+S163,Kiran Menon,10,Male,Maths,63,89.2,Term 1
+S163,Kiran Menon,10,Male,Science,54,89.2,Term 1
+S163,Kiran Menon,10,Male,English,60,89.2,Term 1
+S163,Kiran Menon,10,Male,Social Studies,65,89.2,Term 1
+S164,Meera Menon,10,Female,Maths,57,81.0,Term 1
+S164,Meera Menon,10,Female,Science,59,81.0,Term 1
+S164,Meera Menon,10,Female,English,63,81.0,Term 1
+S164,Meera Menon,10,Female,Social Studies,72,81.0,Term 1
+S165,Rahul Menon,9,Female,Maths,67,92.9,Term 1
+S165,Rahul Menon,9,Female,Science,79,92.9,Term 1
+S165,Rahul Menon,9,Female,English,85,92.9,Term 1
+S165,Rahul Menon,9,Female,Social Studies,76,92.9,Term 1
+S166,Sneha Menon,9,Male,Maths,65,91.3,Term 1
+S166,Sneha Menon,9,Male,Science,59,91.3,Term 1
+S166,Sneha Menon,9,Male,English,81,91.3,Term 1
+S166,Sneha Menon,9,Male,Social Studies,66,91.3,Term 1
+S167,Vikram Menon,9,Female,Maths,73,87.6,Term 1
+S167,Vikram Menon,9,Female,Science,65,87.6,Term 1
+S167,Vikram Menon,9,Female,English,75,87.6,Term 1
+S167,Vikram Menon,9,Female,Social Studies,67,87.6,Term 1
+S168,Ananya Menon,8,Female,Maths,54,100.0,Term 1
+S168,Ananya Menon,8,Female,Science,55,100.0,Term 1
+S168,Ananya Menon,8,Female,English,63,100.0,Term 1
+S168,Ananya Menon,8,Female,Social Studies,63,100.0,Term 1
+S169,Arjun Menon,10,Male,Maths,53,74.6,Term 1
+S169,Arjun Menon,10,Male,Science,61,74.6,Term 1
+S169,Arjun Menon,10,Male,English,63,74.6,Term 1
+S169,Arjun Menon,10,Male,Social Studies,78,74.6,Term 1
+S170,Isha Menon,10,Male,Maths,61,71.3,Term 1
+S170,Isha Menon,10,Male,Science,75,71.3,Term 1
+S170,Isha Menon,10,Male,English,68,71.3,Term 1
+S170,Isha Menon,10,Male,Social Studies,69,71.3,Term 1
+S171,Karthik Menon,8,Female,Maths,58,71.2,Term 1
+S171,Karthik Menon,8,Female,Science,67,71.2,Term 1
+S171,Karthik Menon,8,Female,English,75,71.2,Term 1
+S171,Karthik Menon,8,Female,Social Studies,82,71.2,Term 1
+S172,Lakshmi Menon,9,Male,Maths,77,99.9,Term 1
+S172,Lakshmi Menon,9,Male,Science,88,99.9,Term 1
+S172,Lakshmi Menon,9,Male,English,87,99.9,Term 1
+S172,Lakshmi Menon,9,Male,Social Studies,91,99.9,Term 1
+S173,Nikhil Patel,9,Male,Maths,88,98.6,Term 1
+S173,Nikhil Patel,9,Male,Science,100,98.6,Term 1
+S173,Nikhil Patel,9,Male,English,93,98.6,Term 1
+S173,Nikhil Patel,9,Male,Social Studies,90,98.6,Term 1
+S174,Priya Patel,9,Male,Maths,57,80.5,Term 1
+S174,Priya Patel,9,Male,Science,82,80.5,Term 1
+S174,Priya Patel,9,Male,English,77,80.5,Term 1
+S174,Priya Patel,9,Male,Social Studies,68,80.5,Term 1
+S175,Rohan Patel,10,Male,Maths,71,73.5,Term 1
+S175,Rohan Patel,10,Male,Science,72,73.5,Term 1
+S175,Rohan Patel,10,Male,English,83,73.5,Term 1
+S175,Rohan Patel,10,Male,Social Studies,60,73.5,Term 1
+S176,Sanjana Patel,10,Female,Maths,82,93.1,Term 1
+S176,Sanjana Patel,10,Female,Science,85,93.1,Term 1
+S176,Sanjana Patel,10,Female,English,79,93.1,Term 1
+S176,Sanjana Patel,10,Female,Social Studies,96,93.1,Term 1
+S177,Tarun Patel,10,Male,Maths,68,87.4,Term 1
+S177,Tarun Patel,10,Male,Science,78,87.4,Term 1
+S177,Tarun Patel,10,Male,English,92,87.4,Term 1
+S177,Tarun Patel,10,Male,Social Studies,73,87.4,Term 1
+S178,Uma Patel,8,Female,Maths,72,80.3,Term 1
+S178,Uma Patel,8,Female,Science,80,80.3,Term 1
+S178,Uma Patel,8,Female,English,89,80.3,Term 1
+S178,Uma Patel,8,Female,Social Studies,77,80.3,Term 1
+S179,Varun Patel,8,Male,Maths,68,80.1,Term 1
+S179,Varun Patel,8,Male,Science,82,80.1,Term 1
+S179,Varun Patel,8,Male,English,82,80.1,Term 1
+S179,Varun Patel,8,Male,Social Studies,65,80.1,Term 1
+S180,Yamini Patel,10,Male,Maths,65,90.7,Term 1
+S180,Yamini Patel,10,Male,Science,85,90.7,Term 1
+S180,Yamini Patel,10,Male,English,82,90.7,Term 1
+S180,Yamini Patel,10,Male,Social Studies,73,90.7,Term 1
+S181,Aarav Patel,8,Female,Maths,79,88.7,Term 1
+S181,Aarav Patel,8,Female,Science,85,88.7,Term 1
+S181,Aarav Patel,8,Female,English,93,88.7,Term 1
+S181,Aarav Patel,8,Female,Social Studies,78,88.7,Term 1
+S182,Diya Patel,10,Male,Maths,55,93.0,Term 1
+S182,Diya Patel,10,Male,Science,66,93.0,Term 1
+S182,Diya Patel,10,Male,English,68,93.0,Term 1
+S182,Diya Patel,10,Male,Social Studies,70,93.0,Term 1
+S183,Kiran Patel,8,Male,Maths,68,91.8,Term 1
+S183,Kiran Patel,8,Male,Science,81,91.8,Term 1
+S183,Kiran Patel,8,Male,English,90,91.8,Term 1
+S183,Kiran Patel,8,Male,Social Studies,84,91.8,Term 1
+S184,Meera Patel,9,Male,Maths,76,81.4,Term 1
+S184,Meera Patel,9,Male,Science,79,81.4,Term 1
+S184,Meera Patel,9,Male,English,78,81.4,Term 1
+S184,Meera Patel,9,Male,Social Studies,81,81.4,Term 1
+S185,Rahul Das,8,Female,Maths,76,72.7,Term 1
+S185,Rahul Das,8,Female,Science,72,72.7,Term 1
+S185,Rahul Das,8,Female,English,71,72.7,Term 1
+S185,Rahul Das,8,Female,Social Studies,72,72.7,Term 1
+S186,Sneha Das,10,Female,Maths,72,99.3,Term 1
+S186,Sneha Das,10,Female,Science,73,99.3,Term 1
+S186,Sneha Das,10,Female,English,82,99.3,Term 1
+S186,Sneha Das,10,Female,Social Studies,80,99.3,Term 1
+S187,Vikram Das,10,Female,Maths,67,97.4,Term 1
+S187,Vikram Das,10,Female,Science,74,97.4,Term 1
+S187,Vikram Das,10,Female,English,76,97.4,Term 1
+S187,Vikram Das,10,Female,Social Studies,62,97.4,Term 1
+S188,Ananya Das,9,Male,Maths,68,86.4,Term 1
+S188,Ananya Das,9,Male,Science,77,86.4,Term 1
+S188,Ananya Das,9,Male,English,79,86.4,Term 1
+S188,Ananya Das,9,Male,Social Studies,73,86.4,Term 1
+S189,Arjun Das,10,Male,Maths,65,74.7,Term 1
+S189,Arjun Das,10,Male,Science,69,74.7,Term 1
+S189,Arjun Das,10,Male,English,72,74.7,Term 1
+S189,Arjun Das,10,Male,Social Studies,72,74.7,Term 1
+S190,Isha Das,9,Female,Maths,53,84.9,Term 1
+S190,Isha Das,9,Female,Science,51,84.9,Term 1
+S190,Isha Das,9,Female,English,69,84.9,Term 1
+S190,Isha Das,9,Female,Social Studies,53,84.9,Term 1
+S191,Karthik Das,8,Male,Maths,74,87.9,Term 1
+S191,Karthik Das,8,Male,Science,79,87.9,Term 1
+S191,Karthik Das,8,Male,English,85,87.9,Term 1
+S191,Karthik Das,8,Male,Social Studies,84,87.9,Term 1
+S192,Lakshmi Das,10,Male,Maths,78,100.0,Term 1
+S192,Lakshmi Das,10,Male,Science,64,100.0,Term 1
+S192,Lakshmi Das,10,Male,English,78,100.0,Term 1
+S192,Lakshmi Das,10,Male,Social Studies,72,100.0,Term 1
+S193,Nikhil Das,9,Male,Maths,65,100.0,Term 1
+S193,Nikhil Das,9,Male,Science,83,100.0,Term 1
+S193,Nikhil Das,9,Male,English,90,100.0,Term 1
+S193,Nikhil Das,9,Male,Social Studies,75,100.0,Term 1
+S194,Priya Das,8,Male,Maths,79,86.8,Term 1
+S194,Priya Das,8,Male,Science,73,86.8,Term 1
+S194,Priya Das,8,Male,English,79,86.8,Term 1
+S194,Priya Das,8,Male,Social Studies,91,86.8,Term 1
+S195,Rohan Das,9,Female,Maths,60,81.5,Term 1
+S195,Rohan Das,9,Female,Science,60,81.5,Term 1
+S195,Rohan Das,9,Female,English,72,81.5,Term 1
+S195,Rohan Das,9,Female,Social Studies,65,81.5,Term 1
+S196,Sanjana Das,9,Male,Maths,59,80.1,Term 1
+S196,Sanjana Das,9,Male,Science,70,80.1,Term 1
+S196,Sanjana Das,9,Male,English,63,80.1,Term 1
+S196,Sanjana Das,9,Male,Social Studies,62,80.1,Term 1
+S197,Tarun Rao,8,Male,Maths,84,97.1,Term 1
+S197,Tarun Rao,8,Male,Science,92,97.1,Term 1
+S197,Tarun Rao,8,Male,English,98,97.1,Term 1
+S197,Tarun Rao,8,Male,Social Studies,85,97.1,Term 1
+S198,Uma Rao,9,Female,Maths,77,86.3,Term 1
+S198,Uma Rao,9,Female,Science,71,86.3,Term 1
+S198,Uma Rao,9,Female,English,91,86.3,Term 1
+S198,Uma Rao,9,Female,Social Studies,71,86.3,Term 1
+S199,Varun Rao,10,Male,Maths,75,92.7,Term 1
+S199,Varun Rao,10,Male,Science,68,92.7,Term 1
+S199,Varun Rao,10,Male,English,88,92.7,Term 1
+S199,Varun Rao,10,Male,Social Studies,77,92.7,Term 1
+S200,Yamini Rao,10,Male,Maths,71,80.3,Term 1
+S200,Yamini Rao,10,Male,Science,78,80.3,Term 1
+S200,Yamini Rao,10,Male,English,89,80.3,Term 1
+S200,Yamini Rao,10,Male,Social Studies,89,80.3,Term 1
+S201,Aarav Rao,9,Male,Maths,66,100.0,Term 1
+S201,Aarav Rao,9,Male,Science,71,100.0,Term 1
+S201,Aarav Rao,9,Male,English,79,100.0,Term 1
+S201,Aarav Rao,9,Male,Social Studies,74,100.0,Term 1
+S202,Diya Rao,9,Male,Maths,54,100.0,Term 1
+S202,Diya Rao,9,Male,Science,61,100.0,Term 1
+S202,Diya Rao,9,Male,English,71,100.0,Term 1
+S202,Diya Rao,9,Male,Social Studies,75,100.0,Term 1
+S203,Kiran Rao,8,Female,Maths,89,89.3,Term 1
+S203,Kiran Rao,8,Female,Science,88,89.3,Term 1
+S203,Kiran Rao,8,Female,English,89,89.3,Term 1
+S203,Kiran Rao,8,Female,Social Studies,90,89.3,Term 1
+S204,Meera Rao,10,Female,Maths,56,87.8,Term 1
+S204,Meera Rao,10,Female,Science,63,87.8,Term 1
+S204,Meera Rao,10,Female,English,63,87.8,Term 1
+S204,Meera Rao,10,Female,Social Studies,59,87.8,Term 1
+S205,Rahul Rao,9,Female,Maths,62,80.4,Term 1
+S205,Rahul Rao,9,Female,Science,66,80.4,Term 1
+S205,Rahul Rao,9,Female,English,73,80.4,Term 1
+S205,Rahul Rao,9,Female,Social Studies,70,80.4,Term 1
+S206,Sneha Rao,10,Male,Maths,56,79.9,Term 1
+S206,Sneha Rao,10,Male,Science,62,79.9,Term 1
+S206,Sneha Rao,10,Male,English,63,79.9,Term 1
+S206,Sneha Rao,10,Male,Social Studies,63,79.9,Term 1
+S207,Vikram Rao,9,Female,Maths,52,76.6,Term 1
+S207,Vikram Rao,9,Female,Science,62,76.6,Term 1
+S207,Vikram Rao,9,Female,English,68,76.6,Term 1
+S207,Vikram Rao,9,Female,Social Studies,58,76.6,Term 1
+S208,Ananya Rao,8,Female,Maths,62,84.8,Term 1
+S208,Ananya Rao,8,Female,Science,62,84.8,Term 1
+S208,Ananya Rao,8,Female,English,67,84.8,Term 1
+S208,Ananya Rao,8,Female,Social Studies,61,84.8,Term 1
+S209,Arjun Singh,10,Female,Maths,78,82.8,Term 1
+S209,Arjun Singh,10,Female,Science,81,82.8,Term 1
+S209,Arjun Singh,10,Female,English,82,82.8,Term 1
+S209,Arjun Singh,10,Female,Social Studies,88,82.8,Term 1
+S210,Isha Singh,8,Female,Maths,68,84.3,Term 1
+S210,Isha Singh,8,Female,Science,91,84.3,Term 1
+S210,Isha Singh,8,Female,English,76,84.3,Term 1
+S210,Isha Singh,8,Female,Social Studies,77,84.3,Term 1
+S211,Karthik Singh,10,Female,Maths,81,90.9,Term 1
+S211,Karthik Singh,10,Female,Science,89,90.9,Term 1
+S211,Karthik Singh,10,Female,English,96,90.9,Term 1
+S211,Karthik Singh,10,Female,Social Studies,88,90.9,Term 1
+S212,Lakshmi Singh,8,Male,Maths,74,73.8,Term 1
+S212,Lakshmi Singh,8,Male,Science,69,73.8,Term 1
+S212,Lakshmi Singh,8,Male,English,73,73.8,Term 1
+S212,Lakshmi Singh,8,Male,Social Studies,64,73.8,Term 1
+S213,Nikhil Singh,9,Female,Maths,78,86.2,Term 1
+S213,Nikhil Singh,9,Female,Science,78,86.2,Term 1
+S213,Nikhil Singh,9,Female,English,79,86.2,Term 1
+S213,Nikhil Singh,9,Female,Social Studies,76,86.2,Term 1
+S214,Priya Singh,9,Male,Maths,78,76.1,Term 1
+S214,Priya Singh,9,Male,Science,64,76.1,Term 1
+S214,Priya Singh,9,Male,English,61,76.1,Term 1
+S214,Priya Singh,9,Male,Social Studies,63,76.1,Term 1
+S215,Rohan Singh,10,Female,Maths,78,86.1,Term 1
+S215,Rohan Singh,10,Female,Science,85,86.1,Term 1
+S215,Rohan Singh,10,Female,English,89,86.1,Term 1
+S215,Rohan Singh,10,Female,Social Studies,88,86.1,Term 1
+S216,Sanjana Singh,8,Male,Maths,47,77.8,Term 1
+S216,Sanjana Singh,8,Male,Science,57,77.8,Term 1
+S216,Sanjana Singh,8,Male,English,53,77.8,Term 1
+S216,Sanjana Singh,8,Male,Social Studies,53,77.8,Term 1
+S217,Tarun Singh,9,Male,Maths,73,85.1,Term 1
+S217,Tarun Singh,9,Male,Science,75,85.1,Term 1
+S217,Tarun Singh,9,Male,English,93,85.1,Term 1
+S217,Tarun Singh,9,Male,Social Studies,89,85.1,Term 1
+S218,Uma Singh,9,Male,Maths,75,92.0,Term 1
+S218,Uma Singh,9,Male,Science,74,92.0,Term 1
+S218,Uma Singh,9,Male,English,82,92.0,Term 1
+S218,Uma Singh,9,Male,Social Studies,65,92.0,Term 1
+S219,Varun Singh,9,Male,Maths,76,81.1,Term 1
+S219,Varun Singh,9,Male,Science,76,81.1,Term 1
+S219,Varun Singh,9,Male,English,83,81.1,Term 1
+S219,Varun Singh,9,Male,Social Studies,79,81.1,Term 1
+S220,Yamini Singh,9,Female,Maths,75,94.7,Term 1
+S220,Yamini Singh,9,Female,Science,76,94.7,Term 1
+S220,Yamini Singh,9,Female,English,85,94.7,Term 1
+S220,Yamini Singh,9,Female,Social Studies,91,94.7,Term 1
